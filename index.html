@@ -6,7 +6,7 @@
 <title>Portfolio — Informatics Engineering Student</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#F3F0E8; --paper-2:#EAE5D9; --card:#F8F6F0; --ink:#16150F; --ink-2:#2B2923;
@@ -174,7 +174,7 @@ body.no-hints .ph{background:none;color:inherit;padding:0}
 .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;border-bottom:1px solid var(--line-2);padding-bottom:20px;margin-bottom:40px}
 .sec-head .num{font-family:var(--mono);font-size:12.5px;color:var(--accent);font-weight:500}
 .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4.6vw,58px);line-height:1;margin-top:8px;letter-spacing:-.01em}
-.sec-head p{font-size:15.5px;color:var(--muted);max-width:380px;text-align:right}
+.sec-head p{font-size:15.5px;color:var(--muted);max-width:380px;text-align:right;margin-left:auto}
 @media (max-width:700px){.sec-head p{text-align:left}}
 
 /* experience cards */
@@ -365,6 +365,49 @@ body.no-hints .ph{background:none;color:inherit;padding:0}
 .rv{opacity:0;transition:opacity .6s ease}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* ===== THEME: pink · cream · rose — matches Naswa's Canva deck ===== */
+:root{--paper:#F4ECE4;--paper-2:#F6DCDD;--pink:#F1C3C8;--card:#FCF7F2;--ink:#3A1F26;--ink-2:#55353C;--muted:#80606A;
+  --line:rgba(181,72,93,.16);--line-2:rgba(181,72,93,.32);--accent:#B5485D;--accent-soft:rgba(181,72,93,.12);
+  --serif:"Oranienbaum",Georgia,serif;--script:"Cormorant Garamond",Georgia,serif}
+[data-theme="dark"]{--paper:#2A1418;--paper-2:#3A1D22;--pink:#46222A;--card:#33191E;--ink:#F6E6E3;--ink-2:#E8CFCB;--muted:#C9A3A6;
+  --line:rgba(246,230,227,.12);--line-2:rgba(246,230,227,.24);--accent:#F2A0AF;--accent-soft:rgba(242,160,175,.14)}
+body::before,body::after{content:"";position:fixed;left:0;right:0;height:10px;background:var(--pink);z-index:65;pointer-events:none}
+body::before{top:0}body::after{bottom:0}
+[data-theme="dark"] body::before,[data-theme="dark"] body::after{background:var(--accent)}
+#progress{top:10px}.nav{top:10px}
+.hero h1,.sec-head h2,.d-head h1,.contact .big,.exp h4,.proj h4,.cw h5,.ach h4,.soft h5,.index-grid a{text-transform:uppercase;color:var(--accent);font-family:var(--serif);letter-spacing:0}
+.hero h1{font-size:clamp(48px,7.4vw,118px);line-height:.95}
+.hero h1 em,.contact .big em{color:var(--ink);font-style:normal}
+.sec-head h2{font-size:clamp(44px,5.4vw,72px);line-height:.95}
+.d-head h1{line-height:.95}
+.hero,.sec.alt,.glance.alt{background:var(--pink);box-shadow:0 0 0 100vmax var(--pink);clip-path:inset(0 -100vmax)}
+.sec.alt{padding-bottom:clamp(70px,8vw,110px);margin-top:clamp(70px,8vw,110px)}
+.sec.alt + .sec{}
+.alt .exp,.alt .gl,.alt .cert,.alt .lang,.alt .soft{background:var(--card)}
+.alt .lang-grid,.alt .soft-grid{background:var(--line-2)}
+.face{border:10px solid var(--card);box-shadow:0 30px 60px -30px rgba(90,30,45,.45)}
+.ring text{fill:var(--accent);font-family:var(--sans);font-weight:600}
+.ring-line{border-color:var(--accent);opacity:.35}
+.badge-float,.btn-solid,.period{background:var(--accent);color:#fff}
+.btn-solid:hover{background:var(--ink)}
+.side b{font-family:var(--script);font-style:italic;font-weight:600;color:var(--ink)}
+.lede{font-family:var(--script);font-style:italic;font-weight:500;line-height:1.2}
+.exp-photo{margin:8px 8px 0;border-radius:6px;overflow:hidden}
+.exp-thumbs{padding:4px 8px 0}
+.exp h4{font-size:30px;line-height:1}
+.exp p,.d-content p,.hero-intro,.prose p{font-family:var(--script);font-size:1.22em;line-height:1.45;color:var(--ink-2)}
+.exp p,.d-content p{font-style:italic}
+.gl .cat,.sec-head .num,.exp-more{color:var(--accent)}
+.gl h5{font-family:var(--serif);text-transform:uppercase;font-weight:400;font-size:19px;color:var(--accent);line-height:1.05}
+.gl .pic,.cert .media,.proj .cover{border-radius:6px}
+.gl .pic{margin:7px 7px 0}
+.contact{background:var(--pink);color:var(--ink)}
+[data-theme="dark"] .contact{background:var(--pink);color:var(--ink)}
+.contact .pill{border-color:var(--line-2)}
+.ticks li::before{background:var(--accent)}
+.chip{border-color:var(--line-2);color:var(--ink-2)}
+.ph{background:var(--accent-soft);color:var(--accent)}
 </style>
 </head>
 <body>
@@ -449,10 +492,11 @@ const PORTFOLIO = {
 
   /* 2 — ABOUT ME */
   about: {
-    lede: "Mahasiswa aktif Teknik Informatika Universitas Esa Unggul, lulusan SMK jurusan Rekayasa Perangkat Lunak.",
+    lede: "Aku Naswa, mahasiswi Teknik Informatika di Universitas Esa Unggul.",
     paragraphs: [
-      "Berpengalaman membangun aplikasi web berbasis PHP dan sedang mengembangkan aplikasi Android.",
-      "Aktif di organisasi, kepanitiaan, dan produksi konten digital, serta terbiasa berbicara di depan publik, bekerja dalam tim, dan beradaptasi cepat."
+      "Selain berkutat sama dunia IT, aku juga punya ketertarikan besar di bidang kreatif dan komunikasi, karena buat aku, gabungan antara logika teknik dan kreativitas itu seru banget buat dikembangin.",
+      "Lulusan SMK Rekayasa Perangkat Lunak yang sudah membangun aplikasi web berbasis PHP dan sedang mengembangkan aplikasi Android.",
+      "Energi positif, pembagian waktu yang rapi, dan gampang banget adaptasi. Aku percaya kalau hal-hal besar itu selalu dimulai dari langkah-langkah kecil yang dikerjain bareng dengan seru dan penuh komitmen."
     ],
     facts: [
       { label: "Based in", value: "Jakarta, Indonesia" },
@@ -579,10 +623,10 @@ const PORTFOLIO = {
       role: "Praktik Kerja Lapangan (PKL)",
       org: "KPP Pratama Pulo Gadung",
       type: "Internship · semasa SMK",
-      period: "[Periode PKL]",
+      period: "2022",
       location: "Jakarta",
-      summary: "[Tuliskan tugas dan tanggung jawabmu selama PKL.]",
-      details: [],
+      summary: "Pengalaman pertama di lingkungan kerja profesional selama masa SMK.",
+      details: ["Mengembangkan kemampuan dasar administrasi dan manajemen data", "Belajar profesionalisme di tempat kerja"],
       skills: [], media: [{ src: "assets/dummy/pkl-1.jpg", caption: "Foto contoh" }], links: []
     }
   ],
@@ -607,22 +651,23 @@ const PORTFOLIO = {
       type: "Duta kampus",
       period: "Periode berakhir 2025",
       location: "",
-      summary: "Mewakili kampus dalam kegiatan promosi dan acara resmi.",
+      summary: "Mewakili Universitas Esa Unggul untuk branding, public relations, dan acara resmi kampus.",
       details: [
         "Menjadi MC dan pembicara di beberapa kegiatan kampus",
-        "Membuat konten promosi kreatif untuk media sosial universitas"
+        "Membuat konten promosi kreatif untuk media sosial universitas",
+        "Mengasah public speaking, networking, dan komunikasi"
       ],
       skills: ["Public Speaking", "MC", "Content Creation"], media: [{ src: "assets/dummy/duta-kampus-1.jpg", caption: "Foto contoh" }, { src: "assets/dummy/duta-kampus-2.jpg", caption: "Foto contoh" }, { src: "assets/dummy/duta-kampus-3.jpg", caption: "Foto contoh" }], links: []
     },
     {
       id: "bem-esa-unggul",
-      role: "Anggota",
-      org: "Badan Eksekutif Mahasiswa (BEM) Universitas Esa Unggul",
+      role: "Departemen P3 — Pemberdayaan & Perlindungan Perempuan",
+      org: "BEM Wilayah (BEMWIL)",
       type: "Organisasi kampus",
       period: "2025",
       location: "",
-      summary: "Membuat konten kampanye sosial dan publikasi kegiatan, serta menjadi MC.",
-      details: [],
+      summary: "Fokus pada kampanye sosial dan advokasi hak-hak perempuan.",
+      details: ["Memegang konsep proyek kreatif dan publikasi digital", "Membuat konten untuk meningkatkan kesadaran tentang hak perempuan", "Menjadi MC di berbagai acara"],
       skills: ["Content Creation", "MC"], media: [{ src: "assets/dummy/bem-1.jpg", caption: "Foto contoh" }, { src: "assets/dummy/bem-2.jpg", caption: "Foto contoh" }], links: []
     }
   ],
@@ -637,7 +682,7 @@ const PORTFOLIO = {
       period: "2025",
       location: "",
       summary: "Menilai hasil karya peserta lomba coding bersama tim teknis.",
-      details: ["Mengarahkan dan mendampingi peserta selama jalannya lomba."],
+      details: ["Mengarahkan dan mendampingi peserta selama jalannya lomba.", "Mengasah wawasan teknis, koordinasi tim, dan analisis objektif"],
       skills: ["Event Management", "Teamwork"], media: [{ src: "assets/dummy/coding-unity-1.jpg", caption: "Foto contoh" }, { src: "assets/dummy/coding-unity-2.jpg", caption: "Foto contoh" }, { src: "assets/dummy/coding-unity-3.jpg", caption: "Foto contoh" }], links: []
     }
   ],
@@ -667,17 +712,22 @@ const PORTFOLIO = {
       role: "Liaison Officer (LO) VIP",
       org: "FORPODIS — “Satu Hati Satu Semangat”",
       type: "Volunteer",
-      period: "[Tahun]",
+      period: "2022",
       location: "",
-      summary: "Bertugas sebagai LO VIP dan membantu kelancaran acara bagi peserta disabilitas.",
-      details: [],
+      summary: "Bertugas sebagai LO VIP di acara sosial yang mendukung dan memberdayakan penyandang disabilitas.",
+      details: ["Mendampingi tamu VIP, termasuk Mikha Tambayong dan tokoh inspiratif lainnya, dari awal sampai akhir acara", "Belajar empati, komunikasi lintas budaya, dan kolaborasi"],
       skills: ["Komunikasi", "Event Management"], media: [{ src: "assets/dummy/forpodis-1.jpg", caption: "Foto contoh" }, { src: "assets/dummy/forpodis-2.jpg", caption: "Foto contoh" }], links: []
     }
   ],
 
   /* 14 — CREATIVE WORK & CONTENT CREATION
      Add posts, videos, designs you made (e.g. for Youth Ranger, Duta Kampus, BEM). */
-  creative: [],
+  creative: [
+    { id: "talent-esa-unggul", title: "Talent & Creative — Konten Digital Esa Unggul", type: "Video konten", year: "", cover: "assets/dummy/creative-esa-unggul.jpg",
+      summary: "Menjadi talent dan tim kreatif untuk konten media sosial resmi Universitas Esa Unggul.", overview: [], gallery: [], links: [], documents: [] },
+    { id: "konten-yri", title: "Content Creator — Youth Ranger Indonesia", type: "Video konten", year: "", cover: "assets/dummy/creative-yri.jpg",
+      summary: "Sekilas perjalananku membuat konten bersama Youth Ranger Indonesia.", overview: [], gallery: [], links: [], documents: [] }
+  ],
 
   /* 15 — LEADERSHIP & SOFT SKILLS */
   leadership: {
@@ -794,7 +844,7 @@ const firstPhoto = e => e.cover || e.image || ((e.media||e.gallery||[]).find(m=>
 const photoCount = e => (e.media||e.gallery||[]).filter(m=>has(m.src)).length;
 function renderGlance(){
   const groups = [[P.academicProjects,"Proyek"],[P.personalProjects,"Proyek"],[P.work,"Internship"],[P.organizations,"Organisasi"],
-    [P.committees,"Kepanitiaan"],[P.volunteer,"Volunteer"],[P.achievements,"Prestasi"],[P.creative,"Karya"]];
+    [P.committees,"Kepanitiaan"],[P.volunteer,"Volunteer"],[P.achievements,"Prestasi"],[P.creative,"Konten"]];
   let i = 0;
   const cards = groups.flatMap(([list,cat]) => (list||[]).map(e => {
     const isExp = !e.title, img = firstPhoto(e), n = photoCount(e);
@@ -960,6 +1010,7 @@ function renderAll(){
     renderCreative(), renderLeadership()
   ].join("");
   renderContact();
+  document.querySelectorAll("#sections > .sec").forEach((s,i)=>{ if(i%2) s.classList.add("alt"); });
 }
 
 /* ---------- detail page ---------- */
